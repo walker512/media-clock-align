@@ -1,0 +1,15 @@
+{
+  "reference_start":"2026-11-01T05:30:00Z",
+  "sources":[
+    {"id":"clock-a","mode":"timestamp-only","anchors":[]},
+    {"id":"clock-b","mode":"calibrated","anchors":[
+      {"observed":"2026-11-01T01:30:02-04:00","reference":"2026-11-01T05:30:00Z"},
+      {"observed":"2026-11-01T01:30:12-04:00","reference":"2026-11-01T05:30:10Z"}
+    ]}
+  ],
+  "clips":[
+    {"id":"a-fall-first","source":"clock-a","start":"2026-11-01T01:30:00-04:00","end":"2026-11-01T01:30:01-04:00"},
+    {"id":"a-fall-second","source":"clock-a","start":"2026-11-01T01:30:00-05:00","end":"2026-11-01T01:30:01-05:00"},
+    {"id":"b-corrected","source":"clock-b","start":"2026-11-01T01:30:03-04:00","end":"2026-11-01T01:30:04-04:00"}
+  ]
+}
